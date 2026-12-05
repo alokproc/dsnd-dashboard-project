@@ -1,0 +1,8 @@
+[flake8]
+max-line-length = 120
+exclude = .git,__pycache__,venv,env,.venv,build,dist,src
+per-file-ignores =
+    # package / sub-package re-exports
+    */__init__.py: F401, F403
+    # FastHTML convention: `from fasthtml.common import *`
+    report/dashboard.py: F403, F405
